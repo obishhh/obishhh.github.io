@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["HR9V5GZC5N.com.twofold.app"],
+        "components": [
+          { "/": "/twofold-site/pass/*" }
+        ]
+      }
+    ]
+  }
+}
